@@ -15,3 +15,9 @@ Test a different script version with the switch of a query string.
 
 ### cdnjs command - Gem
 * https://github.com/jstayton/version.js.git
+
+### CDN.io
+
+CDN.io is there to always give you get the latest version of hosted JavaScript libraries on public CDNs
+
+* https://github.com/dariocravero/cdnio
