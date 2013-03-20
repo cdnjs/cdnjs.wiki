@@ -21,3 +21,7 @@ Test a different script version with the switch of a query string.
 CDN.io is there to always give you get the latest version of hosted JavaScript libraries on public CDNs
 
 * https://github.com/dariocravero/cdnio
+### cdnjs Mvc Helper
+An ASP.net MVC3 web helper for loading scripts from http://cdnjs.com.
+
+* https://github.com/jcreamer898/CdnJs-MVC-Helper.git
