@@ -32,3 +32,9 @@ An ASP.net MVC3 web helper for loading scripts from http://cdnjs.com.
 A command line interface to search/install Javascript/CSS libraries from http://cdnjs.com
 
 * https://github.com/yejianye/cdnjs-cli
+
+### AssetHat
+
+Load CSS and JS faster in Rails. Your assets are covered.
+
+* https://github.com/mintdigital/asset_hat
