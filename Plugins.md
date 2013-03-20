@@ -2,7 +2,7 @@ Community Plugins
 -----------------
 
 ### Sublime Text
-* https://github.com/dafrancis/Sublime-Text--cdnjs.git
+* https://github.com/dafrancis/Sublime-Text--cdnjs
 
 ### Version.js
 
