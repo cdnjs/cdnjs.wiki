@@ -38,3 +38,9 @@ A command line interface to search/install Javascript/CSS libraries from http://
 Load CSS and JS faster in Rails. Your assets are covered.
 
 * https://github.com/mintdigital/asset_hat
+
+### gimme assets
+
+gimme is a little, experimental tool to manage web assets from the CLI.
+
+* https://github.com/mklabs/gimme-assets.git
