@@ -1,1 +1,1 @@
-* [cdnjs Plugins](Plugins)
+* [[Plugins]]
