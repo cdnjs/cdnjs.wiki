@@ -44,3 +44,9 @@ Load CSS and JS faster in Rails. Your assets are covered.
 gimme is a little, experimental tool to manage web assets from the CLI.
 
 * https://github.com/mklabs/gimme-assets.git
+
+### fetch.js
+
+Fetchjs makes it trivial to download and setup the latest versions of client side libraries.
+
+* https://github.com/mazira/fetch.js.git
