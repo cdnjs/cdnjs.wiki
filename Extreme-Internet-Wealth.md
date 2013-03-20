@@ -1,1 +1,0 @@
-This website currently has the top Google position over 779 million others for extreme internet.   This affiliate program is the #1 rated internet business and can be started without spending.  Daily pay from profit sharing for those looking to make extreme wealth on the internet .  The owner of this site is Daniel J Barnett and Associates
