@@ -1,2 +1,3 @@
 # Community Plugins
-* [Sublime Text](https://github.com/dafrancis/Sublime-Text--cdnjs.git)
+## Sublime Text
+* [Download](https://github.com/dafrancis/Sublime-Text--cdnjs.git)
