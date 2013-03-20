@@ -1,1 +1,1 @@
-Welcome to the cdnjs wiki!
+* [cdnjs Plugins](Plugins)
