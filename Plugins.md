@@ -14,7 +14,7 @@ Test a different script version with the switch of a query string.
 * http://wordpress.org/extend/plugins/cdnjs/
 
 ### cdnjs command - Gem
-* https://github.com/jstayton/version.js.git
+* https://github.com/rstacruz/cdnjs-command
 
 ### CDN.io
 
