@@ -1,1 +1,1 @@
-* [[Plugins]]
+* [[Extensions, Plugins, Resources]]
