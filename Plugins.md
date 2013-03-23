@@ -1,3 +1,7 @@
+### Developers
+
+If you wish to get a list of all the packages you can get the .json from http://cdnjs.com/packages.json
+
 Community Plugins
 -----------------
 
