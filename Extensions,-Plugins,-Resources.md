@@ -54,3 +54,9 @@ gimme is a little, experimental tool to manage web assets from the CLI.
 Fetchjs makes it trivial to download and setup the latest versions of client side libraries.
 
 * https://github.com/mazira/fetch.js.git
+
+### cmbn
+
+Generate and serve combo URLs across various CDNs and other public servers
+
+* https://github.com/gzip/node-cmbn
