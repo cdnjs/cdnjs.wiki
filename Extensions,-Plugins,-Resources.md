@@ -2,6 +2,8 @@
 
 If you wish to get a list of all the packages you can get the .json from http://cdnjs.com/packages.json
 
+To generate a link from the `package.json` file use the template `http(s)://cdnjs.cloudflare.com/ajax/libs/{name}/{version}/{filename}`
+
 Community Plugins
 -----------------
 
