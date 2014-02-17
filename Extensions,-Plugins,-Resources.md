@@ -62,3 +62,15 @@ Fetchjs makes it trivial to download and setup the latest versions of client sid
 Generate and serve combo URLs across various CDNs and other public servers
 
 * https://github.com/gzip/node-cmbn
+
+### cdnjs.el
+
+A front end for http://cdnjs.com for Emacs
+
+* https://github.com/yasuyk/cdnjs.el
+
+### gocdnjs
+
+Command line interface for http://cdnjs.com written in Go
+
+* https://github.com/yasuyk/gocdnjs
