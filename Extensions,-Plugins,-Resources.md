@@ -74,3 +74,9 @@ A front end for http://cdnjs.com for Emacs
 Command line interface for http://cdnjs.com written in Go
 
 * https://github.com/yasuyk/gocdnjs
+
+### Javascript Injector
+
+This extension injects any JS library from CDNJS.com into a page.
+
+* https://chrome.google.com/webstore/detail/javascript-injector/kiengimdfplfobmkpbfmomofoaieaoob?utm_source=github
