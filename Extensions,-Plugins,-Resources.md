@@ -81,3 +81,9 @@ Command line interface for http://cdnjs.com written in Go
 This extension injects any JS library from CDNJS.com into a page.
 
 * https://chrome.google.com/webstore/detail/javascript-injector/kiengimdfplfobmkpbfmomofoaieaoob?utm_source=github
+
+### JSKit (Chrome Extension)
+
+This extension loads any JS or CSS file directly into your open tab. You can manually enter the URL of the file, or use one of the libraries provided by CDNJS.com, which will be automatically listed.
+
+* https://chrome.google.com/webstore/detail/jskit/aopfdhabfojdkgcmibiegfhpfkcokmdg?utm_source=github
