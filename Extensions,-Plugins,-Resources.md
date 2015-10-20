@@ -87,3 +87,9 @@ This extension injects any JS library from CDNJS.com into a page.
 This extension loads any JS or CSS file directly into your open tab. You can manually enter the URL of the file, or use one of the libraries provided by CDNJS.com, which will be automatically listed.
 
 * https://chrome.google.com/webstore/detail/jskit/aopfdhabfojdkgcmibiegfhpfkcokmdg?utm_source=github
+
+### cdnjs-client
+
+A minimalistic bower-like tool for managing web resources relying mainly on [Cdnjs](https://github.com/cdnjs/cdnjs#api). Used on Arch Linux, Git Bash and Babun/Cygwin. Depends on [jq](https://stedolan.github.io/jq/manual/), bash and curl.
+
+* https://github.com/matthewbednarski/cdnjs-client
