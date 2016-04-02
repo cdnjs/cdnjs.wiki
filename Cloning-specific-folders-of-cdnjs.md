@@ -13,6 +13,6 @@ This page is a guide to cloning only some folders of cdnjs using a sparse checko
  * `echo "ajax/libs/another-one/" >> .git/info/sparse-checkout`
 8. `git pull origin master`
 
-Now you can make your changes / add a new library. Make sure that the folder you are working on has been included in step 7, or it will be igonred in commits.
+Now you can make your changes / add a new library. Make sure that the folder you are working on has been included in step 7, or it will be ignored in commits.
 
 *Source: http://stackoverflow.com/a/13738951/3077735*
