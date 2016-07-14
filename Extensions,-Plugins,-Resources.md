@@ -92,4 +92,4 @@ This extension loads any JS or CSS file directly into your open tab. You can man
 
 A minimalistic bower-like tool for managing web resources relying mainly on [Cdnjs](https://github.com/cdnjs/cdnjs#api). Used on Arch Linux, Git Bash and Babun/Cygwin. Depends on [jq](https://stedolan.github.io/jq/manual/), bash and curl.
 
-* https://github.com/matthewbednarski/cdnjs-client
+* http://matthewbednarski.github.io/cdnjs-client/
