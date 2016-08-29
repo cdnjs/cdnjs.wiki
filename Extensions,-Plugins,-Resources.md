@@ -93,3 +93,9 @@ This extension loads any JS or CSS file directly into your open tab. You can man
 A minimalistic bower-like tool for managing web resources relying mainly on [Cdnjs](https://github.com/cdnjs/cdnjs#api). Used on Arch Linux, Git Bash and Babun/Cygwin. Depends on [jq](https://stedolan.github.io/jq/manual/), bash and curl.
 
 * http://matthewbednarski.github.io/cdnjs-client/
+
+### cdnjs-ext
+
+cdnjs-ext is a Chrome extension that allows you to interact with cdnjs in a quick and simple way.
+
+* https://chrome.google.com/webstore/detail/cdnjs-ext/hjelkfgknkclfgkhppidinmemedbgccn?utm_source=github
